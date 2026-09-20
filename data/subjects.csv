@@ -1,0 +1,17 @@
+subject_id,code,name,is_lab
+1,AI,"Artificial Intelligence",0
+2,DBMS,"Data Base Management Systems",0
+3,CN,"Computer Networks",0
+4,WT,"Web Technology",0
+5,BC,"Business Communication",0
+6,PR,"Pattern Recognition",0
+7,HCI,"Human Computer Interface",0
+8,EVS,"Environmental Studies",0
+9,AC5,"Audit Course 5",0
+10,PPA,"Pre Placement Activities",0
+11,AI_LAB,"AI Lab",1
+12,DBMS_LAB,"DBMS Lab",1
+13,CN_LAB,"CN Lab",1
+14,WT_LAB,"WT Lab",1
+15,PR_LAB,"PR Lab",1
+16,HCI_LAB,"HCI Lab",1
